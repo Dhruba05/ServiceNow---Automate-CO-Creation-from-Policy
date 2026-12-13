@@ -1,6 +1,6 @@
-Generate Control Objective UI Action
+//Generate Control Objective UI Action
+//Code:
 
-Code:
 function generateControlObjectives() {
     gsftSubmit(null, g_form.getFormElement(), 'generate_co_with_ai');
 }
@@ -51,7 +51,7 @@ function executeServerAction() {
 }
 
 
-Workspace Client Script:
+//Workspace Client Script:
 
 function onClick(g_form) {
 
